@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Catch The Blocks</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background: #222;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 10px;
+        }
+
+        #gameArea {
+            position: relative;
+            width: 400px;
+            height: 500px;
+            margin: 0 auto;
+            background: #333;
+            border: 3px solid white;
+            overflow: hidden;
+        }
+
+        #player {
+            position: absolute;
+            bottom: 10px;
+            width: 80px;
+            height: 15px;
+            background: lime;
+        }
+
+        .block {
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            background: red;
+        }
+
+        #scoreBoard {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        #gameOver {
+            font-size: 24px;
+            color: red;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Catch The Blocks 🎮</h1>
+<div id="gameArea">
+    <div id="player"></div>
+</div>
+
+<div id="scoreBoard">
+    Score: <span id="score">0</span> |
+    Missed: <span id="missed">
